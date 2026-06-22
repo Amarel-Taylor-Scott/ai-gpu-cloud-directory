@@ -1,0 +1,16 @@
+name: Add / update a provider
+description: Suggest a new GPU/AI cloud provider or a correction
+labels: ["entry"]
+body:
+  - type: input
+    id: name
+    attributes: { label: Provider name }
+    validations: { required: true }
+  - type: input
+    id: homepage
+    attributes: { label: Official homepage URL }
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes: { label: Category, serverless?, spot/community tier?, what they offer }
+    validations: { required: true }

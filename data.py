@@ -1,13 +1,13 @@
-"""GPU & AI Cloud Directory — curated registry.
+"""GPU & AI Cloud Directory - curated registry.
 
 A catalog of cloud providers for AI/ML compute: GPU marketplaces, serverless-GPU
 platforms, managed-training / bare-metal GPU clouds, model-inference APIs, and
 hyperscaler GPU offerings. Entries are public commercial services catalogued with
-links — nothing is vendored here.
+links - nothing is vendored here.
 
 Each entry records: name, category, whether it offers serverless/on-demand
 functions, whether it has a spot/community (cheaper, preemptible) tier, a short
-note, and a homepage. Pricing and availability change constantly — ALWAYS check
+note, and a homepage. Pricing and availability change constantly - ALWAYS check
 the provider for current GPUs and prices. Curation is best-effort and
 community-correctable via PRs; uncertain entries are omitted.
 """
@@ -48,7 +48,7 @@ class Provider:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public GPU/AI cloud providers (links only).
+# Registry - curated, public GPU/AI cloud providers (links only).
 # All are commercial services; verify current GPUs/pricing on each homepage.
 # ---------------------------------------------------------------------------
 PROVIDERS: list[Provider] = [

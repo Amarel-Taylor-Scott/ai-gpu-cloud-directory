@@ -1,0 +1,21 @@
+# ai-gpu-cloud-directory
+
+> Machine-readable Python catalog and zero-dependency CLI (`gpu-dir`) indexing GPU marketplaces, serverless GPU runtimes, managed AI training clouds, token inference APIs, and hyperscaler GPU offerings.
+
+## Core Files
+
+- [README.md](README.md): Auto-generated categorized provider tables, flags legend, and CLI usage.
+- [data.py](data.py): Typed `Provider` and `Category` registry definitions.
+- [report.py](report.py): Deterministic Markdown generator for `README.md`.
+- [main.py](main.py): `gpu-dir` search, filter, stats, CSV/JSON export, and regeneration CLI.
+- [SKILL.md](SKILL.md): Agent skill guide with CLI/Python quickstart and `70%` Default Usable Confidence analog calibration.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Catalog scope, trademark notice, and cloud-compute taxonomy notes.
+- [LICENSE](LICENSE): MIT license for catalog metadata and CLI code.
+
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`), `0-100` analog confidence/contention engine, and MCP server.
+- [GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Interactive browser playground for multi-silo `0-100` analog confidence.
+- [GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain): Walkthrough of multi-silo CodeGraph and DocGraph calibration.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Live `0-100%` analog confidence and epistemic contention grader (`70%` Default Usable Confidence).
+- [Teleion Labs Pricing & Vault Plans](https://teleionlabs.com/pricing): Free Sandbox plus Pro, Team, and Agency Multi-Silo Org Brain vaults.

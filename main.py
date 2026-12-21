@@ -1,4 +1,4 @@
-"""GPU & AI Cloud Directory — CLI.
+"""GPU & AI Cloud Directory - CLI.
 
 Search, filter, and export a curated registry of GPU/AI cloud providers, and
 regenerate the README from it.

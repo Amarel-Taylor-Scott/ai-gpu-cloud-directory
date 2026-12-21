@@ -24,6 +24,7 @@ class Category(Enum):
     managed_training = "managed_training"
     inference_api = "inference_api"
     hyperscaler = "hyperscaler"
+    oss_orchestration = "oss_orchestration"
 
     @property
     def label(self) -> str:
@@ -33,6 +34,7 @@ class Category(Enum):
             "managed_training": "Managed Training / Bare-Metal Clouds",
             "inference_api": "Model Inference APIs",
             "hyperscaler": "Hyperscalers",
+            "oss_orchestration": "Open-Source Multi-Cloud GPU & Serving Orchestrators",
         }[self.value]
 
 
@@ -144,4 +146,42 @@ PROVIDERS: list[Provider] = [
     Provider("Oracle Cloud (OCI)", Category.hyperscaler, "https://www.oracle.com/cloud/compute/gpu/",
              note="OCI bare-metal/VM GPU instances and superclusters.",
              tags=("bare-metal", "superclusters")),
+
+    # --- Open-source multi-cloud GPU & serving orchestrators ---
+    Provider("SkyPilot", Category.oss_orchestration, "https://github.com/skypilot-org/skypilot",
+             spot=True,
+             note="Apache-2.0 multi-cloud AI compute orchestrator provisioning and failing over spot and on-demand GPUs across clouds and Kubernetes.",
+             tags=("open-source", "multi-cloud", "spot-failover", "orchestration")),
+    Provider("dstack", Category.oss_orchestration, "https://github.com/dstackai/dstack",
+             serverless=True, spot=True,
+             note="MPL-2.0 open-source GPU container orchestrator unifying dev environments, training tasks, and autoscaled services across GPU clouds.",
+             tags=("open-source", "multi-cloud", "containers", "orchestration")),
+    Provider("vLLM", Category.oss_orchestration, "https://github.com/vllm-project/vllm",
+             note="Apache-2.0 high-throughput LLM serving and batch inference engine powered by PagedAttention and continuous batching.",
+             tags=("open-source", "inference", "paged-attention", "serving")),
+    Provider("SGLang", Category.oss_orchestration, "https://github.com/sgl-project/sglang",
+             note="Apache-2.0 fast LLM and VLM serving framework featuring RadixAttention prefix caching and structured output decoding.",
+             tags=("open-source", "inference", "radix-attention", "serving")),
+    Provider("BentoML", Category.oss_orchestration, "https://github.com/bentoml/BentoML",
+             serverless=True,
+             note="Apache-2.0 Python model serving framework for autoscaling GPU inference APIs, batch job queues, and compound AI pipelines.",
+             tags=("open-source", "serving", "serverless", "pipelines")),
+    Provider("GPUStack", Category.oss_orchestration, "https://github.com/gpustack/gpustack",
+             note="Apache-2.0 GPU cluster manager orchestrating heterogeneous NVIDIA, AMD, and Apple Silicon nodes for vLLM and SGLang deployments.",
+             tags=("open-source", "cluster-manager", "vllm", "heterogeneous-gpu")),
+    Provider("KubeRay", Category.oss_orchestration, "https://github.com/kuberay-project/kuberay",
+             spot=True,
+             note="Apache-2.0 Kubernetes operator deploying and autoscaling distributed Ray training, batch data processing, and Ray Serve GPU clusters.",
+             tags=("open-source", "kubernetes", "ray", "distributed")),
+    Provider("Volcano", Category.oss_orchestration, "https://github.com/volcano-sh/volcano",
+             spot=True,
+             note="Apache-2.0 CNCF cloud-native batch scheduling system providing gang-scheduling, fair-share queues, and topology-aware GPU allocation.",
+             tags=("open-source", "kubernetes", "batch-scheduling", "cncf")),
+    Provider("AIBrix", Category.oss_orchestration, "https://github.com/vllm-project/aibrix",
+             serverless=True,
+             note="Apache-2.0 cloud-native vLLM control plane providing high-density LoRA multiplexing, KV-cache-aware routing, and GPU autoscaling.",
+             tags=("open-source", "vllm", "lora", "routing")),
+    Provider("Triton Inference Server", Category.oss_orchestration, "https://github.com/triton-inference-server/server",
+             note="BSD-3-Clause multi-framework GPU and CPU inference server supporting TensorRT-LLM, vLLM, PyTorch, ONNX, and dynamic batching.",
+             tags=("open-source", "inference", "tensorrt", "dynamic-batching")),
 ]

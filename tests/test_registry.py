@@ -5,8 +5,8 @@ from __future__ import annotations
 import json
 
 import data
-import report
 import main as cli
+import report
 
 
 def test_registry_nonempty():

@@ -1,0 +1,20 @@
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "to": "github:bentoml/bentoml", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "to": "github:dstackai/dstack", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "to": "github:gpustack/gpustack", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "to": "github:kuberay-project/kuberay", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "to": "github:sgl-project/sglang", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "to": "github:skypilot-org/skypilot", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "to": "github:triton-inference-server/server", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "to": "github:vllm-project/aibrix", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "to": "github:vllm-project/vllm", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "to": "github:volcano-sh/volcano", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory/data.py", "to": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory/main.py", "to": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory/report.py", "to": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory/tests", "to": "github:Amarel-Taylor-Scott/ai-gpu-cloud-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

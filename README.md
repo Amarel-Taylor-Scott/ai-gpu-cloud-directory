@@ -113,7 +113,7 @@ gpu-dir generate               # regenerate this README
 - **[GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/)**: Interactive playground exploring multi-silo `0-100` analog confidence across repositories.
 - **[GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain)**: Walkthrough combining CodeGraph, DocGraph, and infra context in an analog `0-100` Org Brain.
 - **[0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)**: Live grader scoring infra notes and cross-silo contention on a `0-100%` scale (`70%` Default Usable Confidence).
-- **[Teleion Labs Pricing & Vault Plans](https://teleionlabs.com/pricing)**: Free Sandbox plus Pro, Team, and Agency Multi-Silo Org Brain vaults.
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents. [One price.](https://teleionlabs.com/pricing) $49 a month. Customer support. 30-day refund, no questions asked. That's it.
 - Agent docs: [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
 
 ## Contributing

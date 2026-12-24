@@ -35,7 +35,7 @@ print(serverless_apis)
 - [GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Interactive browser playground for `0-100` analog confidence.
 - [GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain): Multi-silo CodeGraph, DocGraph, and infra context walkthrough.
 - [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Live `0-100%` analog confidence and contention grader (`70%` Default Usable Confidence).
-- [Teleion Labs Pricing & Vault Plans](https://teleionlabs.com/pricing): Free Sandbox plus Pro, Team, and Agency Multi-Silo Org Brain vaults.
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents. [One price.](https://teleionlabs.com/pricing) $49 a month. Customer support. 30-day refund, no questions asked. That's it.
 
 ## Verification
 

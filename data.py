@@ -114,6 +114,9 @@ PROVIDERS: list[Provider] = [
     Provider("Genesis Cloud", Category.managed_training, "https://www.genesiscloud.com",
              note="GPU cloud for training and inference.",
              tags=("training",)),
+    Provider("Apidly Cloud", Category.managed_training, "https://apidly.com",
+             note="Managed GPU servers for AI, billed by the second, with an API, CLI and MCP server.",
+             tags=("api", "per-second")),
 
     # --- Model inference APIs ---
     Provider("Together AI", Category.inference_api, "https://www.together.ai", serverless=True,
